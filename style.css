@@ -60,6 +60,10 @@ nav a:hover {
     color: var(--blue-dark);
 }
 
+h1 {
+    margin-left: 9pc;
+}
+
 /* HERO */
 .hero {
     min-height: 620px;
