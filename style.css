@@ -271,3 +271,39 @@ footer p {
         min-height: 190px;
     }
 }
+
+/* PAGE SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Ensure sections flow naturally down the page */
+main {
+    display: block;
+}
+
+.readings-section,
+.information-section,
+.booking-section {
+    position: relative;
+    width: 100%;
+}
+
+/* Slightly more breathing room between sections */
+.readings-section {
+    padding-bottom: 100px;
+}
+
+/* Optional: visible scrollbar */
+body {
+    scrollbar-width: thin;
+    scrollbar-color: #9bb7d3 #f7f1e5;
+}
+
