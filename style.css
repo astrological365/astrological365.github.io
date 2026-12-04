@@ -1,5 +1,4 @@
 
-/* COLOUR PALETTE */
 :root {
     --cream: #f7f1e5;
     --paper: #fcf9f1;
@@ -9,7 +8,6 @@
     --border: #c5d1dc;
 }
 
-/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -21,173 +19,101 @@ html {
 }
 
 body {
-    background-color: var(--cream);
+    background: var(--cream);
     color: var(--navy);
     font-family: 'Cormorant Garamond', serif;
 }
 
 /* NAVIGATION */
+
 .navbar {
+    padding: 22px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
     border-bottom: 1px solid var(--border);
 }
 
 .logo {
     font-family: 'Great Vibes', cursive;
-    font-size: 30px;
+    font-size: 36px;
     color: var(--navy);
     text-decoration: none;
 }
 
-nav {
-    display: flex;
-    gap: 30px;
-}
-
-nav a {
-    color: var(--navy);
-    text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-nav a:hover {
-    color: var(--blue-dark);
-}
-
-h1 {
-    margin-left: 9pc;
-}
-
-/* HERO */
-.hero {
-    min-height: 620px;
-    padding: 110px 20px 70px;
-    text-align: center;
-
-    background-color: var(--paper);
-
-    background-image:
-        linear-gradient(rgba(84,123,159,.07) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(84,123,159,.07) 1px, transparent 1px);
-
-    background-size: 35px 35px;
-
-    border-bottom: 1px solid var(--border);
-}
-
-.hero-decoration {
-    font-size: 35px;
-    color: var(--blue-dark);
-    margin-bottom: 30px;
-}
-
-.eyebrow {
+.nav-subtitle {
     font-family: 'Montserrat', sans-serif;
     font-size: 10px;
-    letter-spacing: 4px;
-    color: var(--blue-dark);
-    margin-bottom: 22px;
+    letter-spacing: 3px;
 }
 
-.hero h1 {
-    font-size: clamp(55px, 9vw, 100px);
-    font-weight: 400;
-    line-height: 1.1;
+/* READING SECTIONS */
+
+.readings-section {
+    padding: 75px 8%;
+    background: var(--paper);
+    background-image:
+        linear-gradient(rgba(84,123,159,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(84,123,159,.06) 1px, transparent 1px);
+    background-size: 35px 35px;
 }
 
-.hero h1 span {
-    font-family: 'Great Vibes', cursive;
-    color: var(--blue-dark);
+.astrology-section {
+    background-color: var(--cream);
 }
 
-.hero-description {
-    max-width: 490px;
-    margin: 25px auto 35px;
-    font-size: 21px;
-    line-height: 1.7;
-}
+/* HEADINGS */
 
-.button {
-    display: inline-block;
-    padding: 15px 32px;
-    border: 1px solid var(--navy);
-    color: var(--navy);
-    text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    transition: .3s ease;
-}
-
-.button:hover {
-    background-color: var(--navy);
-    color: var(--cream);
-}
-
-.hero-bottom {
-    margin-top: 85px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 9px;
-    letter-spacing: 4px;
-    color: var(--blue-dark);
-}
-
-/* GENERAL SECTIONS */
-.section {
-    padding: 100px 10%;
+.section-heading {
     text-align: center;
+    margin-bottom: 45px;
 }
 
-.section h2 {
-    font-size: clamp(38px, 6vw, 58px);
-    font-weight: 400;
-    margin-bottom: 25px;
-}
-
-.about {
-    max-width: 850px;
-    margin: auto;
-}
-
-.about p:not(.eyebrow) {
-    font-size: 21px;
-    line-height: 1.8;
-    margin: 15px auto;
-}
-
-.divider {
+.decoration {
+    display: block;
+    font-size: 29px;
     color: var(--blue-dark);
-    margin-top: 45px;
-    font-size: 20px;
+    margin-bottom: 15px;
 }
 
-/* READINGS */
-.readings {
-    background-color: var(--paper);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
+.section-heading h1,
+.information-section h1,
+.booking-section h1 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: clamp(42px, 6vw, 62px);
+    margin-bottom: 12px;
 }
+
+.section-heading p {
+    font-size: 19px;
+}
+
+/* READING CARDS */
 
 .reading-grid {
+    max-width: 1000px;
+    margin: auto;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    max-width: 950px;
-    margin: 55px auto 0;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
 .reading-card {
-    padding: 45px 30px;
+    min-height: 220px;
+    padding: 35px 22px;
+    background: var(--cream);
     border: 1px solid var(--border);
-    background-color: var(--cream);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     transition: .3s ease;
+}
+
+.astrology-section .reading-card {
+    background: var(--paper);
 }
 
 .reading-card:hover {
@@ -196,101 +122,152 @@ h1 {
 }
 
 .card-symbol {
-    display: block;
-    font-size: 35px;
-    color: var(--blue-dark);
-    margin-bottom: 20px;
-}
-
-.reading-card h3 {
     font-size: 28px;
-    font-weight: 500;
+    color: var(--blue-dark);
     margin-bottom: 15px;
 }
 
+.reading-card h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
 .reading-card p {
-    font-size: 18px;
-    line-height: 1.7;
-    margin-bottom: 20px;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.detail {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--blue-dark);
+    margin-bottom: 12px;
 }
 
 .price {
     font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 2px;
     color: var(--blue-dark);
+    margin-top: 8px;
 }
 
-/* CONTACT */
-.contact {
-    background-color: var(--cream);
+/* INFORMATION */
+
+.information-section,
+.booking-section {
+    padding: 80px 10%;
+    text-align: center;
+    border-top: 1px solid var(--border);
 }
 
-.contact-decoration {
-    font-size: 35px;
-    color: var(--blue-dark);
-    margin-bottom: 25px;
+.information-section {
+    background: var(--paper);
 }
 
-.contact p {
+.information-section p {
+    max-width: 550px;
+    margin: auto;
     font-size: 20px;
     line-height: 1.7;
-    max-width: 550px;
-    margin: 0 auto 30px;
+}
+
+/* BOOKING */
+
+.booking-section {
+    background: var(--cream);
+}
+
+.booking-content {
+    max-width: 600px;
+    margin: 35px auto;
+    text-align: left;
+}
+
+.booking-step {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 20px 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.booking-step span {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: var(--blue-dark);
+}
+
+.booking-step p {
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.payment-methods {
+    margin: 45px 0 25px;
+}
+
+.payment-methods span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--blue-dark);
+}
+
+.payment-methods p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    margin-top: 10px;
+}
+
+.booking-note {
+    font-size: 19px;
+    font-style: italic;
 }
 
 /* FOOTER */
+
 footer {
     text-align: center;
-    padding: 35px 20px;
+    padding: 30px;
     border-top: 1px solid var(--border);
-    color: var(--navy);
+}
+
+footer span {
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
 }
 
 footer p {
-    margin: 8px;
-    font-size: 15px;
-}
-
-footer p:first-child {
-    font-family: 'Great Vibes', cursive;
-    font-size: 27px;
+    font-size: 13px;
+    margin-top: 10px;
 }
 
 /* MOBILE */
-@media (max-width: 650px) {
+
+@media (max-width: 750px) {
+    .reading-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .readings-section {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 500px) {
+    .reading-grid {
+        grid-template-columns: 1fr;
+    }
 
     .navbar {
         flex-direction: column;
-        gap: 20px;
-        padding: 22px 15px;
+        gap: 8px;
     }
 
-    nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav a {
-        font-size: 9px;
-        letter-spacing: 1px;
-    }
-
-    .hero {
-        min-height: 550px;
-        padding-top: 90px;
-    }
-
-    .hero-bottom {
-        margin-top: 65px;
-    }
-
-    .section {
-        padding: 75px 7%;
-    }
-
-    .reading-grid {
-        grid-template-columns: 1fr;
+    .reading-card {
+        min-height: 190px;
     }
 }
